@@ -2092,4 +2092,33 @@ html body.advice-page .advice-wrapper {
         line-height: 1.9;
     }
 }
+body,
+.advice-page {
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #121212;
+  overflow-x: hidden;
+}
 
+body::before,
+.advice-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("ust.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  opacity: 0.35;
+  filter: brightness(0.85) contrast(1.05);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.advice-card,
+.card,
+.content-box {
+  background: rgba(24, 24, 24, 0.72);
+  backdrop-filter: blur(6px);
+}
