@@ -318,3 +318,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
     lecturesGrid.innerHTML = cardsHTML;
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.querySelector(".menu-toggle, .hamburger, .nav-toggle, #menu-btn, #menuToggle, [aria-label*='menu' i], [aria-label*='قائمة']");
+  const menu = document.querySelector(".nav-menu, .sidebar, .side-drawer, .drawer, nav ul, #navMenu, #sidebar");
+
+  if (!btn || !menu) return;
+
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    menu.classList.toggle("open");
+    menu.classList.toggle("active");
+    menu.classList.toggle("show");
+    if (menu.style.display === "block") {
+      menu.style.display = "";
+    } else if (getComputedStyle(menu).display === "none") {
+      menu.style.display = "block";
+    }
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !btn.contains(e.target)) {
+      menu.classList.remove("open", "active", "show");
+      if (menu.style.display === "block") menu.style.display = "";
+    }
+  });
+});
