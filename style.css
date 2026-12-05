@@ -2061,7 +2061,7 @@ html body.about-page .about-label {
 html body.advice-page {
     background:
         linear-gradient(rgba(15, 17, 21, 0.6), rgba(15, 17, 21, 0.6)),
-        url("gg.jpg") center center / cover no-repeat fixed !important;
+        url("tr.jpg") center center / cover no-repeat fixed !important;
     min-height: 100vh;
     overflow-x: hidden;
 }
