@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information Technology 25 - جامعة العلوم والتقانة</title>
+    <!-- استدعاء خط تجوال العربي الأنيق -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <!-- استدعاء أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="index-page">
+
+    <!-- الشريط العلوي (Navbar) -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- الشعار واسم الدفعة (يمين) -->
+            <a href="#home" class="brand">
+                <div class="brand-badge">IT</div>
+                <div class="brand-text">
+                    <span class="brand-title">IT 25</span>
+                    <span class="brand-sub">Information Technology</span>
+                </div>
+            </a>
+
+            <!-- روابط التنقل (وسط) -->
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">الرئيسية</a>
+                <a href="#about" class="nav-link">عن المنصة</a>
+                <a href="#services" class="nav-link">الخدمات</a>
+            </nav>
+
+            <!-- زر دخول الطالب (يسار) -->
+            <div class="nav-actions">
+                <a href="login.html" class="login-link">
+                    <span>دخول الطالب</span>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <!-- زر القائمة للهواتف -->
+                <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- القسم الأول: الواجهة الرئيسية (Hero Section) -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+            
+            <!-- العمود الأيمن: النصوص والترحيب -->
+            <div class="hero-content">
+                <span class="uni-en">UNIVERSITY OF SCIENCE AND TECHNOLOGY</span>
+                <h2 class="uni-ar">جامعة العلوم والتقانة</h2>
+                <h1 class="hero-title">
+                    مرحباً بكم في منصة<br>
+                    <span class="highlight">تقنية المعلومات الدفعة 25</span>
+                </h1>
+                <p class="hero-desc">
+                    منصتكم الأكاديمية الموحدة للتعلم، تبادل المعرفة، والوصول السريع لجميع المحاضرات، الامتحانات السابقة، والمراجع الدراسية لطلاب كلية علوم الحاسوب وتقانة المعلومات.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn-gold">
+                        <span>استكشف المنصة</span>
+                        <i class="fa-solid fa-compass"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- العمود الأيسر: البطاقة الزجاجية (Glass Card) -->
+            <div class="hero-card-wrapper">
+                <div class="glass-card" id="tiltCard">
+                    <div class="card-glow"></div>
+                    <div class="card-circle">
+                        <span>IT</span>
+                    </div>
+                    <h3 class="card-title">Information Technology</h3>
+                    <span class="card-batch">Batch 25</span>
+                    <div class="card-divider"></div>
+                    <p class="card-faculty">Faculty of Computer Science & IT</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- القسم الثاني: خدمات المنصة (Services Section) -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" id="about">
+                <span class="section-en">OUR SERVICES</span>
+                <h2 class="section-title">خدمات المنصة</h2>
+                <p class="section-subtitle">كل ما يحتاجه الطالب في مكان واحد</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- بطاقة 1: المواد الدراسية ومحاضراتها -->
+                <div class="service-card" data-target="courses.html">
+                    <div class="service-icon icon-blue">
+                        <i class="fa-solid fa-book-open">📚</i>
+                    </div>
+                    <h3>المواد الدراسية ومحاضراتها</h3>
+                    <p>الوصول إلى المحاضرات، الامتحانات السابقة، المراجع، والملفات الدراسية مرتبة حسب الفصول.</p>
+                </div>
+
+                <!-- بطاقة 2: الجداول الدراسية -->
+                <div class="service-card" data-target="schedules.html">
+                    <div class="service-icon icon-gold">
+                        <i class="fa-solid fa-calendar-days">📅</i>
+                    </div>
+                    <h3>الجداول الدراسية</h3>
+                    <p>متابعة جدول المحاضرات اليومية، المعامل، وجداول الامتحانات النهائية والنصفية.</p>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="footer">
+        <div class="container">
+            <p>منصة طلاب تقنية المعلومات - الدفعة 24 | جامعة العلوم والتقانة &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- ربط ملف الجافاسكريبت الخارجي -->
+    <script src="script.js"></script>
+</body>
+</html>

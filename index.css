@@ -1,0 +1,36 @@
+/* تنسيقات خاصة بصفحة index.html فقط */
+body.index-page {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 100% !important;
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  overflow-x: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body.index-page > div,
+body.index-page > main,
+body.index-page > section,
+body.index-page .container,
+body.index-page .container-fluid,
+body.index-page .wrapper,
+body.index-page .main-content,
+body.index-page .dashboard,
+body.index-page .dashboard-container,
+body.index-page .content {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body.index-page .row,
+body.index-page .grid,
+body.index-page .cards,
+body.index-page .card {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}

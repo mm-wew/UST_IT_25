@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT 24 | لوحة الطالب</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+    <!-- الشريط العلوي -->
+    <header class="dash-topbar">
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="القائمة">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="user-pill">
+            <i class="fa-solid fa-user"></i>
+            <span id="topbarUserName">طالب IT 24</span>
+        </div>
+    </header>
+
+    <div class="dash-layout">
+        <!-- القائمة الجانبية اليمنى -->
+        <aside class="dash-sidebar" id="dashSidebar">
+            <div class="sidebar-header">
+                <h2 class="sidebar-brand">IT 24</h2>
+                <span class="sidebar-sub">Information Technology</span>
+            </div>
+
+            <div class="sidebar-group">
+                <span class="sidebar-label">القائمة الرئيسية</span>
+                <a href="dashboard.html" class="side-link active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>الرئيسية</span>
+                </a>
+                <a href="courses.html" class="side-link">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>المواد الدراسية</span>
+                </a>
+                
+                <a href="exams.html" class="side-link">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>الامتحانات</span>
+                </a>
+                
+                <a href="about.html" class="side-link">
+                    <i class="fa-solid fa-bell"></i>
+                    <span>عن صانع المنصة</span>
+                </a>
+                
+                <a href="true.html" class="side-link">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>نصائح للبراملة 🤣😂</span>
+                </a>
+               
+            </div>
+
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="logout-btn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>تسجيل الخروج</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- المحتوى الرئيسي -->
+        <main class="dash-main">
+
+            <!-- 1. صورة الجامعة في الأعلى بمساحة كبيرة -->
+            <section class="uni-hero-box">
+                <img src="ust_3.jpg" alt="جامعة العلوم والتقانة" class="uni-hero-img">
+            </section>
+
+            <!-- 2. رسالة الترحيب باسم الطالب المسجل أسفل الصورة مباشرة وفوق المواد الدراسية -->
+            <section class="welcome-banner">
+                <div class="welcome-right">
+                    <span class="dash-tag">STUDENT DASHBOARD</span>
+                    <h1 class="welcome-user">
+                        مرحباً بك، <span id="welcomeUserName">طالب IT 25</span> <span class="wave">👋</span>
+                    </h1>
+                    <p class="welcome-sub">كل ما تحتاجه في رحلتك الأكاديمية في مكان واحد..</p>
+                    <p class="welcome-sub">يمكن لطلاب الكليات الاخرى الاستفادة من المواد المشتركة بينهم(CS/ICT/IS)</p>
+                    <p class="welcome-sub"><p>تحياتي من محمد و زميله أسامة (سنايركم😉😂)</p>
+                </div>
+
+                <div class="welcome-left">
+                    <p class="welcome-platform">مرحباً بك في منصة تقنية المعلومات</p>
+                    <div class="welcome-batch">IT 25</div>
+                    <span class="welcome-motto">معاً نحو مستقبل أفضل</span>
+                </div>
+            </section>
+
+            <!-- 3. شبكة البطاقات (المواد الدراسية، التمارين، الامتحانات...) -->
+            <section class="dash-cards-grid">
+                <a href="courses.html" class="dash-card">
+                    <div class="dash-icon icon-blue"><i class="fa-solid fa-book"></i></div>
+                    <h3>المواد الدراسية</h3>
+                    <p>جميع مواد الدفعة 24</p>
+                    <span class="card-action">استعرض المواد &larr;</span>
+                </a>
+
+                
+
+                <a href="exams.html" class="dash-card">
+                    <div class="dash-icon icon-cyan"><i class="fa-solid fa-clipboard-list"></i></div>
+                    <h3>الامتحانات</h3>
+                    <p>نماذج الامتحانات السابقة</p>
+                    <span class="card-action">عرض الامتحانات &larr;</span>
+                </a>
+
+                <a href="about.html" class="dash-card">
+                    <div class="dash-icon icon-sky"><i class="fa-solid fa-calendar-week"></i></div>
+                    <h3>عن صانع المنصة</h3>
+                    <p> من هو و ما الدافع الذي جعله ينشأ هذه  المنصة؟</p>
+                    <span class="card-action"> إلى &larr;</span>
+                   
+                </a>
+
+                <a href="true.html" class="dash-card">
+                    <div class="dash-icon icon-gold"><i class="fa-solid fa-bell"></i></div>
+                    <h3>نصائح للبراملة 🤣😂</h3>
+                    <p>نصائح قيمة ولا  تقدر بالذهب</p>
+                    <span class="card-action">ملخص النصائح(الذبدة😉)&larr;</span>
+                    </main>
+                    
+    </div>
+
+    <script>
+    (function () {
+        const rawName = (localStorage.getItem('ust_it24_student_name') || '').trim();
+        const rawId = (localStorage.getItem('ust_it24_student_id') || '').trim();
+        const studentLabel = rawName || rawId || 'طالب IT 24';
+
+        ['topbarUserName', 'welcomeUserName', 'studentNameDisplay'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.textContent = studentLabel;
+        });
+
+        document.querySelectorAll('h1, h2, h3, p, span').forEach(el => {
+            if (el.children.length === 0 && el.textContent.includes('طالب IT 24')) {
+                el.textContent = el.textContent.replace(/طالب IT 24/g, studentLabel);
+            }
+        });
+    })();
+    document.querySelectorAll('button, a').forEach(btn => {
+    if (btn.id === 'logoutBtn' || btn.textContent.includes('تسجيل الخروج')) {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            localStorage.removeItem('ust_it24_student_name');
+            localStorage.removeItem('ust_it24_student_id');
+            window.location.href = 'login.html';
+        });
+    }
+});
+    </script>
+</body>
+</html>
+
