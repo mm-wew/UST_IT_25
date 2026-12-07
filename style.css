@@ -2122,3 +2122,19 @@ body::before,
   background: rgba(24, 24, 24, 0.72);
   backdrop-filter: blur(6px);
 }
+
+/* تحكم القائمة الجانبية في الشاشات الصغيرة (الجوال والتابلت) */
+@media (max-width: 768px) {
+  .dash-sidebar {
+    position: fixed;
+    top: 0;
+    right: -270px; /* مخفية خارج الشاشة جهة اليمين لأن الموقع RTL */
+    height: 100vh;
+    z-index: 1000;
+    transition: right 0.3s ease;
+  }
+
+  .dash-sidebar.open {
+    right: 0; /* تظهر داخل الشاشة عند الضغط على زر القائمة */
+  }
+}
