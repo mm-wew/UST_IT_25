@@ -2138,3 +2138,30 @@ body::before,
     right: 0; /* تظهر داخل الشاشة عند الضغط على زر القائمة */
   }
 }
+/* إخفاء الشريط الجانبي في الجوال وإعطاء المحتوى كامل العرض */
+@media (max-width: 768px) {
+  html,
+  body.dashboard-page {
+    overflow-x: hidden;
+  }
+
+  .dash-layout {
+    display: block;
+    width: 100%;
+  }
+
+  .dash-sidebar {
+    position: fixed;
+    top: 64px;
+    left: -280px; /* مخفية بالكامل خارج الشاشة فلا تترك أي خط أو فراغ جانبي */
+    width: 260px;
+    height: calc(100vh - 64px);
+    z-index: 1000;
+    transition: left 0.3s ease;
+    box-shadow: 8px 0 24px rgba(0, 0, 0, 0.6);
+  }
+
+  .dash-sidebar.open {
+    left: 0; /* تظهر بالكامل فوق المحتوى عند الضغط على زر القائمة */
+  }
+}
